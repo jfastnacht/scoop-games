@@ -1,5 +1,5 @@
 {
-    "version": "4519-bb648d4",
+    "version": "4526-0e4b129",
     "description": "Experimental PlayStation Vita emulator",
     "homepage": "https://vita3k.org",
     "license": "GPL-2.0-only",
@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Vita3K/Vita3K/releases/download/continuous/windows-latest.zip",
-            "hash": "3558330e344aba69f5eb559fdc5994067d4cd0d53c3a099e37c5895c302e9355"
+            "hash": "2e008dfcedadcb1609d28be65960fd029d8b14370a03e498e1c17872db0daac6"
         }
     },
     "pre_install": [
