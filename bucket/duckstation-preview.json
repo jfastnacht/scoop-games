@@ -1,5 +1,5 @@
 {
-    "version": "20261229-g562fce1",
+    "version": "20261229-gcd07dfb",
     "description": "A fast PlayStation 1 emulator for PC and Android (preview build)",
     "homepage": "https://github.com/stenzek/duckstation/",
     "license": {
@@ -12,7 +12,7 @@
         "Learn more at: https://www.duckstation.org/wiki/BIOS"
     ],
     "url": "https://github.com/stenzek/duckstation/releases/download/preview/duckstation-windows-x64-release.zip",
-    "hash": "2995a9dec1c85fb283a63b9c81a2f856270e7b63fbb03b410b2d175578ad1412",
+    "hash": "6dd0d26f901acdb021fa8d95a91c9c6c66bf471f6cfd2ea43cc53db3a0d0bd2c",
     "installer": {
         "script": [
             "if (!(Test-Path \"$persist_dir\")) {",
